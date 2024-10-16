@@ -1,7 +1,7 @@
 
 ![佐々木 山奥SEOの山奥SEOマニュアル。](https://github.com/user-attachments/assets/403e518e-e2e0-491a-9662-651b64869e89)
 
-## そもそも山奥SEOとは何？
+## 山奥SEOとは何？
 
 山奥SEOとは、検索ボリュームが非常に低いキーワード（1～100程度の月間検索数）を狙ったSEO戦略です。この手法は、競合が少ないため、少ない労力で上位表示がしやすい特徴があります。
 
@@ -45,8 +45,9 @@
 
 山奥SEOにはデメリットもあります。以下の2つが主な問題点です。
 
-https://github.com/nyasabi/yamaoku-SEO/wiki/%E5%B1%B1%E5%A5%A5SEO%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%E2%80%90%E4%BD%90%E3%80%85%E6%9C%A8-%E5%B1%B1%E5%A5%A5SEO#%E5%B0%91%E3%81%AA%E3%81%84%E5%8A%B4%E5%8A%9B%E3%81%A7%E4%B8%8A%E4%BD%8D%E8%A1%A8%E7%A4%BA%E3%81%8C%E5%8F%AF%E8%83%BD
+[* やる気が必用](https://github.com/nyasabi/yamaoku-SEO/wiki/%E5%B1%B1%E5%A5%A5SEO%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%E2%80%90%E4%BD%90%E3%80%85%E6%9C%A8-%E5%B1%B1%E5%A5%A5SEO#%E3%82%84%E3%82%8B%E6%B0%97%E3%81%8C%E5%BF%85%E7%94%A8)
 
+[* キーワード探しが意外に難しい](https://github.com/nyasabi/yamaoku-SEO/wiki/%E5%B1%B1%E5%A5%A5SEO%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%E2%80%90%E4%BD%90%E3%80%85%E6%9C%A8-%E5%B1%B1%E5%A5%A5SEO#%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%E6%8E%A2%E3%81%97%E3%81%8C%E6%84%8F%E5%A4%96%E3%81%AB%E9%9B%A3%E3%81%97%E3%81%84)
 1つずつ解説していきます。
 
 ### やる気が必用
