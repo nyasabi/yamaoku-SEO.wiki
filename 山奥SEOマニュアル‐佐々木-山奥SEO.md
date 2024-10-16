@@ -73,7 +73,7 @@ https://github.com/nyasabi/yamaoku-SEO/wiki/%E5%B1%B1%E5%A5%A5SEO%E3%83%9E%E3%83
 
 [* AIを使う](https://github.com/nyasabi/yamaoku-SEO/wiki/%E5%B1%B1%E5%A5%A5SEO%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%E2%80%90%E4%BD%90%E3%80%85%E6%9C%A8-%E5%B1%B1%E5%A5%A5SEO#ai%E3%82%92%E4%BD%BF%E3%81%86)
 
-[* アフィリエイト案件を使う](アフィリエイト案件を使う)
+[* アフィリエイト案件を使う](https://github.com/nyasabi/yamaoku-SEO/wiki/%E5%B1%B1%E5%A5%A5SEO%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%E2%80%90%E4%BD%90%E3%80%85%E6%9C%A8-%E5%B1%B1%E5%A5%A5SEO#%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88%E6%A1%88%E4%BB%B6%E3%82%92%E4%BD%BF%E3%81%86)
 
 1つずつ解説していきます。
 
