@@ -2,7 +2,8 @@
 ![佐々木 山奥SEOの山奥SEOマニュアル。](https://github.com/user-attachments/assets/403e518e-e2e0-491a-9662-651b64869e89)
 
 **この記事を書いた人（架空の人ですｗ）**
-![佐々木-山奥SEO](https://github.com/user-attachments/assets/1087cc04-1299-41b9-92ee-99c3eec8f1a8)
+<img src="https://github.com/user-attachments/assets/1087cc04-1299-41b9-92ee-99c3eec8f1a8" width="300*300" alt="佐々木 山奥SEO">
+
 名前: 佐々木 山奥SEO (Sasaki YamaokuSEO)
 年齢: 29歳
 職業: 山奥SEOコンサルタント
